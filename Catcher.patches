@@ -1,0 +1,1214 @@
+{
+  "id": "89452287402eff0734bc58edee792f8951eb2",
+  "revision": "502062de99673b2a431a84ecc20aecbb5f6f",
+  "version": {
+    "dev": 0,
+    "patch": 0,
+    "prod": 174
+  },
+  "creatorIdentifier": "com.facebook.arstudio.skylight",
+  "creatorPlatform": "macosx",
+  "creatorFileVersion": {
+    "dev": 0,
+    "patch": 0,
+    "prod": 159
+  },
+  "visual_programming": {
+    "connections": [
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:103537-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:103435-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "101",
+        "toPatch": "template_patch_model:103479-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:103539-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:103479-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "producer_patch_model:102563-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "100"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:108805-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:106941-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:109093-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "consumer_patch_model:108807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:109781-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "producer_patch_model:102563-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "1002",
+        "toPatch": "template_patch_model:106941-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:12460-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPatch": "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "8947138476997335331"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:12462-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPatch": "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "8947138476997335331"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:12464-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPatch": "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "8947138476997335331"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:12466-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPatch": "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "8947138476997335331"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:325080-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:324012-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:325036-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:325082-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPatch": "template_patch_model:325036-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "consumer_patch_model:320640-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:3736-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "fromPatch": "template_patch_model:106941-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "101",
+        "toPatch": "template_patch_model:3734-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:3738-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "fromPatch": "template_patch_model:3734-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:3742-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "fromPatch": "template_patch_model:103479-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:3740-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:646063-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:646019-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:646109-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646019-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:646991-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646901-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:930624-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:323074-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:930566-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:930628-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:930566-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:324012-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:937852-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:218807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "4691250081699407682"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:937854-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "14709335212662774067",
+        "toPatch": "consumer_patch_model:379351-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:937856-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "3278239031671883944",
+        "toPatch": "template_patch_model:646901-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:937858-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "14643676373727074792",
+        "toPatch": "consumer_patch_model:379401-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944712-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "3634903699650811854"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944714-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "4841169578166569641"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944716-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "7993840275107750637",
+        "toPatch": "consumer_patch_model:212283-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944718-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "12748688222419264498",
+        "toPatch": "consumer_patch_model:212569-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944720-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "2973821147888496945",
+        "toPatch": "consumer_patch_model:212117-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:944722-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "5028792707792235994",
+        "toPatch": "template_patch_model:323074-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951576-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "3634903699650811854"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951578-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "4841169578166569641"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951580-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "7993840275107750637",
+        "toPatch": "consumer_patch_model:647001-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951582-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "12748688222419264498",
+        "toPatch": "consumer_patch_model:647287-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951584-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "2973821147888496945",
+        "toPatch": "consumer_patch_model:647573-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:951586-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "5028792707792235994",
+        "toPatch": "template_patch_model:324012-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "3"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958440-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "3634903699650811854"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958442-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "4841169578166569641"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958444-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "7993840275107750637",
+        "toPatch": "consumer_patch_model:125077-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958446-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "12748688222419264498",
+        "toPatch": "consumer_patch_model:125363-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958448-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "2973821147888496945",
+        "toPatch": "consumer_patch_model:124911-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:958450-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "5028792707792235994",
+        "toPatch": "template_patch_model:323074-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965304-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "3634903699650811854"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965306-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "100",
+        "toPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "4841169578166569641"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965308-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "7993840275107750637",
+        "toPatch": "consumer_patch_model:783460-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965310-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "12748688222419264498",
+        "toPatch": "consumer_patch_model:783746-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965312-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "2973821147888496945",
+        "toPatch": "consumer_patch_model:783294-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:965314-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPatch": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "fromPort": "5028792707792235994",
+        "toPatch": "template_patch_model:930566-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "toPort": "2"
+      }
+    ],
+    "graphs": [
+      {
+        "modelName": "patch_graph",
+        "identifier": "patch_graph:89538-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "subpatches": [
+          "consumer_patch_model:108807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:124911-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:125077-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:125363-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:212117-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:212283-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:212569-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:320640-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:379351-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:379401-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "consumer_patch_model:647001-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "consumer_patch_model:647287-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "consumer_patch_model:647573-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "consumer_patch_model:783294-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "consumer_patch_model:783460-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "consumer_patch_model:783746-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "producer_patch_model:102563-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:103435-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:103479-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:106941-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+          "template_patch_model:218807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:323074-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:324012-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:325036-287402ef-f073-4bc5-8ede-e792f8951eb2",
+          "template_patch_model:3734-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+          "template_patch_model:3740-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+          "template_patch_model:646019-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "template_patch_model:646901-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+          "template_patch_model:930566-296682a0-d5cb-488d-b534-a7fb6c339fd8"
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "modelName": "consumer_patch_model",
+        "name": "catcher",
+        "identifier": "consumer_patch_model:108807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:105113-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "position",
+        "position": [
+          1508,
+          -52
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object1",
+        "identifier": "consumer_patch_model:124911-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:110377-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "visible",
+        "position": [
+          1100,
+          620
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object1",
+        "identifier": "consumer_patch_model:125077-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:110377-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "position",
+        "position": [
+          1100,
+          452
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object1",
+        "identifier": "consumer_patch_model:125363-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:110377-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "scale",
+        "position": [
+          1100,
+          548
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object2",
+        "identifier": "consumer_patch_model:212117-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:148031-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "visible",
+        "position": [
+          1052,
+          1004
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object2",
+        "identifier": "consumer_patch_model:212283-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:148031-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "position",
+        "position": [
+          1052,
+          812
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object2",
+        "identifier": "consumer_patch_model:212569-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "plane:148031-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "scale",
+        "position": [
+          1052,
+          908
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "2dText0",
+        "identifier": "consumer_patch_model:320640-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "2_d_text_model:269757-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "planar_text_text",
+        "position": [
+          2444,
+          860
+        ],
+        "values": [
+          {
+            "port": "2",
+            "value": {
+              "t": "string",
+              "v": "Text"
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "Timer",
+        "identifier": "consumer_patch_model:379351-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "2_d_text_model:352843-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "planar_text_text",
+        "position": [
+          956,
+          164
+        ],
+        "values": [
+          {
+            "port": "2",
+            "value": {
+              "t": "string",
+              "v": "Text"
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "GameOver",
+        "identifier": "consumer_patch_model:379401-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "2_d_text_model:379397-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "objectProperty": "visible",
+        "position": [
+          1028,
+          308
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object3",
+        "identifier": "consumer_patch_model:647001-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:607815-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "position",
+        "position": [
+          1148,
+          1508
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object3",
+        "identifier": "consumer_patch_model:647287-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:607815-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "scale",
+        "position": [
+          1148,
+          1580
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object3",
+        "identifier": "consumer_patch_model:647573-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:607815-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "visible",
+        "position": [
+          1148,
+          1652
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object4",
+        "identifier": "consumer_patch_model:783294-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:758224-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "visible",
+        "position": [
+          1100,
+          1316
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object4",
+        "identifier": "consumer_patch_model:783460-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:758224-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "position",
+        "position": [
+          1100,
+          1148
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "object4",
+        "identifier": "consumer_patch_model:783746-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "object": "plane:758224-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "objectProperty": "scale",
+        "position": [
+          1100,
+          1220
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "patch_asset_instance_model",
+        "name": "Game Timer",
+        "identifier": "patch_asset_instance_model:936356-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "patchAsset": "patch_data_base_model:95511-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          692,
+          188
+        ],
+        "values": [
+          {
+            "port": "13635942228079695314",
+            "value": {
+              "t": "double",
+              "v": 30
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "patch_asset_instance_model",
+        "name": "Game Logic - Catch Game",
+        "identifier": "patch_asset_instance_model:937860-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "patchAsset": "patch_data_base_model:95509-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          620,
+          764
+        ],
+        "values": [
+          {
+            "port": "1011340944720897486",
+            "value": {
+              "t": "double",
+              "v": 1
+            }
+          },
+          {
+            "port": "17432440697236928714",
+            "value": {
+              "t": "double",
+              "v": 0.5
+            }
+          },
+          {
+            "port": "3634903699650811854",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          },
+          {
+            "port": "3811454921295672041",
+            "value": {
+              "t": "double",
+              "v": 1.5
+            }
+          },
+          {
+            "port": "8947138476997335331",
+            "value": {
+              "t": "double",
+              "v": 0.8
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "patch_asset_instance_model",
+        "name": "Game Logic - Catch Game",
+        "identifier": "patch_asset_instance_model:944724-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "patchAsset": "patch_data_base_model:95509-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          620,
+          1484
+        ],
+        "values": [
+          {
+            "port": "17432440697236928714",
+            "value": {
+              "t": "double",
+              "v": 0.5
+            }
+          },
+          {
+            "port": "3811454921295672041",
+            "value": {
+              "t": "double",
+              "v": 1.75
+            }
+          },
+          {
+            "port": "8947138476997335331",
+            "value": {
+              "t": "double",
+              "v": 0.8
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "patch_asset_instance_model",
+        "name": "Game Logic - Catch Game",
+        "identifier": "patch_asset_instance_model:951588-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "patchAsset": "patch_data_base_model:95509-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          620,
+          428
+        ],
+        "values": [
+          {
+            "port": "1011340944720897486",
+            "value": {
+              "t": "double",
+              "v": 0
+            }
+          },
+          {
+            "port": "17432440697236928714",
+            "value": {
+              "t": "double",
+              "v": 0.5
+            }
+          },
+          {
+            "port": "3634903699650811854",
+            "value": {
+              "t": "bool",
+              "v": true
+            }
+          },
+          {
+            "port": "8947138476997335331",
+            "value": {
+              "t": "double",
+              "v": 0.8
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "patch_asset_instance_model",
+        "name": "Game Logic - Catch Game",
+        "identifier": "patch_asset_instance_model:958452-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "patchAsset": "patch_data_base_model:95509-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          620,
+          1124
+        ],
+        "values": [
+          {
+            "port": "17432440697236928714",
+            "value": {
+              "t": "double",
+              "v": 0.6
+            }
+          },
+          {
+            "port": "3811454921295672041",
+            "value": {
+              "t": "double",
+              "v": 1.3
+            }
+          },
+          {
+            "port": "8947138476997335331",
+            "value": {
+              "t": "double",
+              "v": 0.8
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "producer_patch_model",
+        "name": "faceTracker0",
+        "identifier": "producer_patch_model:102563-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "object": "facetracker:102427-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          607.75,
+          27.5
+        ]
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Face Finder",
+        "identifier": "template_patch_model:103435-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          236,
+          44
+        ],
+        "templateId": "builtin.faceTracker"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Face Select",
+        "identifier": "template_patch_model:103479-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          404,
+          20
+        ],
+        "templateId": "builtin.facePicker"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Unpack",
+        "identifier": "template_patch_model:106941-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          764,
+          44
+        ],
+        "templateId": "builtin.group.shaderVectorUnpack",
+        "variantInfo": "shader_vec3"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Pack",
+        "identifier": "template_patch_model:108419-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          1340,
+          20
+        ],
+        "templateId": "builtin.group.pack",
+        "values": [
+          {
+            "port": "2",
+            "value": {
+              "t": "double",
+              "v": -0.16
+            }
+          }
+        ],
+        "variantInfo": "shader_vec3"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Value",
+        "identifier": "template_patch_model:12458-d0715202-8c4f-456f-8c9d-ded2116f424a",
+        "position": [
+          -4,
+          980
+        ],
+        "templateId": "builtin.value",
+        "values": [
+          {
+            "port": "1",
+            "value": {
+              "t": "double",
+              "v": 0.5
+            }
+          }
+        ],
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Screen Tap",
+        "identifier": "template_patch_model:218807-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          548,
+          260
+        ],
+        "templateId": "builtin.tapGesture"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Pulse Merge",
+        "identifier": "template_patch_model:323074-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          1196,
+          692
+        ],
+        "templateId": "builtin.variadicPulseMerge",
+        "variadicInfo": {
+          "input": 2
+        },
+        "variantInfo": "pulse"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Counter",
+        "identifier": "template_patch_model:324012-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          1964,
+          812
+        ],
+        "templateId": "builtin.counter",
+        "values": [
+          {
+            "port": "4",
+            "value": {
+              "t": "int",
+              "v": 0
+            }
+          },
+          {
+            "port": "5",
+            "value": {
+              "t": "int",
+              "v": 9999
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "To String",
+        "identifier": "template_patch_model:325036-287402ef-f073-4bc5-8ede-e792f8951eb2",
+        "position": [
+          2252,
+          860
+        ],
+        "templateId": "builtin.toStringComponent",
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Add",
+        "identifier": "template_patch_model:3734-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "position": [
+          1124,
+          92
+        ],
+        "templateId": "builtin.variadicMathAdd",
+        "values": [
+          {
+            "port": "2",
+            "value": {
+              "t": "double",
+              "v": -0.12
+            }
+          }
+        ],
+        "variadicInfo": {
+          "input": 2
+        },
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Chin",
+        "identifier": "template_patch_model:3740-7cb47115-7d81-437b-bc7c-3342ba83d8fe",
+        "position": [
+          452,
+          164
+        ],
+        "templateId": "builtin.chin"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "pos",
+        "identifier": "template_patch_model:646019-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "position": [
+          1556,
+          44
+        ],
+        "templateId": "builtin.broadcast.emitter",
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "pos",
+        "identifier": "template_patch_model:646065-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "position": [
+          20,
+          1196
+        ],
+        "templateId": "builtin.broadcast.receiver",
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "runtime",
+        "identifier": "template_patch_model:646901-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "position": [
+          1124,
+          236
+        ],
+        "templateId": "builtin.broadcast.emitter",
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "runtime",
+        "identifier": "template_patch_model:646947-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "position": [
+          -4,
+          1124
+        ],
+        "templateId": "builtin.broadcast.receiver",
+        "variantInfo": "float"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Pulse Merge",
+        "identifier": "template_patch_model:930566-296682a0-d5cb-488d-b534-a7fb6c339fd8",
+        "position": [
+          1628,
+          740
+        ],
+        "templateId": "builtin.variadicPulseMerge",
+        "variadicInfo": {
+          "input": 2
+        },
+        "variantInfo": "pulse"
+      }
+    ]
+  }
+}

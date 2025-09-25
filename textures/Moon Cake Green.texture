@@ -1,0 +1,36 @@
+{
+  "modelName": "texture",
+  "name": "Moon Cake Green",
+  "identifier": "texture:12834-d0715202-8c4f-456f-8c9d-ded2116f424a",
+  "alphaPremultiplicationMode": "should_premultiply",
+  "assetDataHash": "5651f4f9f0fb6520ac435b79ff4d1822",
+  "assetLocator": "textures/Moon Cake Green.png",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "none",
+  "excludeDuringExport": false,
+  "excludeFromPackage": false,
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 1000,
+  "importIssues": {},
+  "isExternalAsset": true,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "clamp",
+  "vWrapMode": "clamp",
+  "width": 1000,
+  "children": [
+    {
+      "modelName": "data_texture_metadata_model",
+      "name": "data_texture_metadata_model0",
+      "assetDataHash": "5651f4f9f0fb6520ac435b79ff4d1822",
+      "colorCount": 2906,
+      "detectedAlphaChannel": "eight_bit_full_range",
+      "detectedOriginalFormat": "png",
+      "entropyOfDistribution": 2.4329792789577693,
+      "pixelsHigh": 1000,
+      "pixelsWide": 1000
+    }
+  ]
+}

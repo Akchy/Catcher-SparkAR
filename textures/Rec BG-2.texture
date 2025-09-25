@@ -1,0 +1,36 @@
+{
+  "modelName": "texture",
+  "name": "Rec BG",
+  "identifier": "texture:10276-d0715202-8c4f-456f-8c9d-ded2116f424a",
+  "alphaPremultiplicationMode": "should_premultiply",
+  "assetDataHash": "7426c72b01e13adff921baa7a6959f96",
+  "assetLocator": "textures/Rec BG.png",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "none",
+  "excludeDuringExport": false,
+  "excludeFromPackage": false,
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 559,
+  "importIssues": {},
+  "isExternalAsset": true,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "clamp",
+  "vWrapMode": "clamp",
+  "width": 1024,
+  "children": [
+    {
+      "modelName": "data_texture_metadata_model",
+      "name": "data_texture_metadata_model0",
+      "assetDataHash": "7426c72b01e13adff921baa7a6959f96",
+      "colorCount": 829,
+      "detectedAlphaChannel": "eight_bit_full_range",
+      "detectedOriginalFormat": "png",
+      "entropyOfDistribution": 0.30402920564865754,
+      "pixelsHigh": 559,
+      "pixelsWide": 1024
+    }
+  ]
+}

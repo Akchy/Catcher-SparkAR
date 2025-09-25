@@ -1,0 +1,36 @@
+{
+  "modelName": "texture",
+  "name": "chinese bowl",
+  "identifier": "texture:8878-d0715202-8c4f-456f-8c9d-ded2116f424a",
+  "alphaPremultiplicationMode": "should_premultiply",
+  "assetDataHash": "1145cf4ab93c6235b6cf36d06d9cf914",
+  "assetLocator": "textures/chinese bowl.png",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "none",
+  "excludeDuringExport": false,
+  "excludeFromPackage": false,
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 500,
+  "importIssues": {},
+  "isExternalAsset": true,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "clamp",
+  "vWrapMode": "clamp",
+  "width": 500,
+  "children": [
+    {
+      "modelName": "data_texture_metadata_model",
+      "name": "data_texture_metadata_model0",
+      "assetDataHash": "1145cf4ab93c6235b6cf36d06d9cf914",
+      "colorCount": 19012,
+      "detectedAlphaChannel": "eight_bit_full_range",
+      "detectedOriginalFormat": "png",
+      "entropyOfDistribution": 4.665892393259672,
+      "pixelsHigh": 500,
+      "pixelsWide": 500
+    }
+  ]
+}
